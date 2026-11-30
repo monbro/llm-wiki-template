@@ -1,0 +1,49 @@
+{
+  "window.title": "🐸🌿 ${rootName}${separator}${activeEditorShort}",
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.lineNumbers": "off",
+  "editor.renderLineHighlight": "none",
+  "editor.fontSize": 15,
+  "editor.lineHeight": 1.65,
+  "workbench.editor.showTabs": "single",
+  "markdown.updateLinksOnFileMove.enabled": "always",
+  "markdown.preview.fontSize": 15,
+  "markdown.preview.lineHeight": 1.7,
+  "workbench.colorCustomizations": {
+    "[Light 2026]": {
+      "titleBar.activeBackground": "#E89B48",
+      "titleBar.activeForeground": "#1E1610",
+      "titleBar.inactiveBackground": "#F0B97A",
+      "titleBar.inactiveForeground": "#3B2B1C",
+      "activityBar.background": "#E89B48",
+      "activityBar.foreground": "#1E1610",
+      "activityBar.inactiveForeground": "#5C4024",
+      "activityBar.activeBorder": "#1E1610",
+      "statusBar.background": "#E89B48",
+      "statusBar.foreground": "#1E1610",
+      "statusBar.noFolderBackground": "#E89B48",
+      "editor.background": "#FFF9F2",
+      "sideBar.background": "#FDF2E4",
+      "editorGroupHeader.tabsBackground": "#FBEAD6",
+      "panel.background": "#FDF2E4"
+    },
+    "[Dark 2026]": {
+      "titleBar.activeBackground": "#7A4414",
+      "titleBar.activeForeground": "#FFF4E6",
+      "titleBar.inactiveBackground": "#5E3410",
+      "titleBar.inactiveForeground": "#D8C3AD",
+      "activityBar.background": "#7A4414",
+      "activityBar.foreground": "#FFF4E6",
+      "activityBar.inactiveForeground": "#C9A785",
+      "activityBar.activeBorder": "#FFB86C",
+      "statusBar.background": "#7A4414",
+      "statusBar.foreground": "#FFF4E6",
+      "statusBar.noFolderBackground": "#7A4414",
+      "editor.background": "#281D14",
+      "sideBar.background": "#21170F",
+      "editorGroupHeader.tabsBackground": "#312317",
+      "panel.background": "#21170F"
+    }
+  }
+}
